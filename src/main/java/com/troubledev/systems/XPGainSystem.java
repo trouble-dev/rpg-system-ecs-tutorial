@@ -20,7 +20,7 @@ public class XPGainSystem extends DeathSystems.OnDeathSystem {
     @NullableDecl
     @Override
     public Query<EntityStore> getQuery() {
-        return Archetype.of(DeathComponent.getComponentType());
+        return Archetype.empty();
     }
 
     @Override
